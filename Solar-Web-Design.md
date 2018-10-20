@@ -1,5 +1,4 @@
 # How to Build a Low-tech Website: Design Techniques and Process
-Marie Otsuka
 
 Low-tech Magazine is a technology website that looks at sustainable historical alternatives to modern-day tech. A radical redesign, intended to minimize the energy used to access its content, recently launched at [solar.lowtechmagazine.com](https://solar.lowtechmagazine.com/).
 
@@ -53,7 +52,6 @@ Go to Settings, and scroll down to Appearance, then select Customize Fonts `chro
 It looks like newer version of Safari have removed the font customization feature, which used to be in the Appearance tab of Preferences. The latest version barely has any out-of-the box controls, although it looks like it allows you to use your own stylesheet if you know CSS.
 	
 ![safari](https://marieotsuka.github.io/blog/img/safari.png)
-
 
 
 ## Images
@@ -303,8 +301,8 @@ In addition to the battery level, other information about the website server is 
 
 ## Print Styles
 
-The new version of the website features printer-friendly styling.
-Styling for printing is similar to styling for mobile devices — but instead of setting rules by break point, we use [print media queries](https://developer.mozilla.org/en-US/docs/Web/Guide/Printing). Here, we wanted to challenge the assuption that consuming something digitally isn't necessarily more sustainable. Rather, if printing is necessary, we wanted to design a printed version that was as resourceful as its web counterpart.
+The new version of the website features printer-friendly styling. Here, we wanted to challenge the assumption that consuming something digitally isn't necessarily more sustainable. Rather, if printing is necessary, we wanted to design a printed version that was as resourceful as its web counterpart, maximizing the page space.
+Styling for printing is similar to styling for mobile devices — but instead of setting rules by break point, we use [print media queries](https://developer.mozilla.org/en-US/docs/Web/Guide/Printing). 
 
 ```css
 @media print {
