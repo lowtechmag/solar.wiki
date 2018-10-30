@@ -55,7 +55,7 @@ It looks like newer version of Safari have removed the font customization featur
 
 
 ## Images
-The lightest websites would exist without any images or graphical elements. See [mother] That said, imagery is an important part of communicating content. We used several techniques for compressing
+The lightest websites would exist without any images or graphical elements. That said, imagery is an important part of communicating content. We used several techniques to minimize the server and data load for our images: heavily compressed dithered images, inline SVGs, and image sprites.
 
 
 ### Dithered images
@@ -303,6 +303,8 @@ In addition to the battery level, other information about the website server is 
 
 The new version of the website features printer-friendly styling. Here, we wanted to challenge the assumption that consuming something digitally isn't necessarily more sustainable. Rather, if printing is necessary, we wanted to design a printed version that was as resourceful as its web counterpart, maximizing the page space.
 Styling for printing is similar to styling for mobile devices — but instead of setting rules by break point, we use [print media queries](https://developer.mozilla.org/en-US/docs/Web/Guide/Printing). 
+
+![print preview](https://marieotsuka.github.io/blog/img/printstyle.png)
 
 ```css
 @media print {
